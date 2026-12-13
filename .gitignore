@@ -1,0 +1,26 @@
+# Build artifacts
+target/
+*.class
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# IDE files
+.idea/
+*.iml
+.settings/
+.project
+.classpath
+
+# Logs
+*.log
+
+# macOS metadata
+.DS_Store
+
+# Frontend dependencies and build artifacts
+node_modules/
+dist/
+.angular/
